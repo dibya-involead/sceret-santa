@@ -1,0 +1,2 @@
+chekc thr dir using mutple agents . for server just next js directly . use api fodler directly an amske it next js also 
+add in hr route hr can add all teh pople and afetr that hr will hit the button that is ready ti shuffle for secret sant then after button hit , the employee will get the secret sant a till that in employee after login will show scret sant will reveal soon 

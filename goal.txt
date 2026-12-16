@@ -1,0 +1,32 @@
+# Involead Secret Santa — Project Goal
+
+Create a fun, secure, and user-friendly Secret Santa application exclusively for Involead employees, with HR having complete control over the gift exchange process.
+
+HR should be able to log in using an email address and password, create employee accounts with their names and unique passwords, configure the gifting budget, and manage the entire event. Employees cannot register themselves or access the application until HR creates their accounts.
+
+Employees can log in using their name and the password provided by HR. Once logged in, they can submit their gift preferences through simple text, Amazon or Flipkart product links, and optional reference images.
+
+Employees must strictly follow the gifting budget configured by HR. Display a clear and playful warning: **"Stay within the budget, or Santa might leave you with zero gifts!"** HR should have complete visibility into employee wishlists, product links, reference images, and budget violations, with the ability to reject inappropriate or over-budget requests.
+
+Once everyone has submitted their wishes, HR can initiate the random shuffle by clicking the **Start Secret Santa** button. The shuffle must ensure that nobody is assigned to themselves, no recipient is assigned more than once, and every included employee has exactly one Secret Santa.
+
+If the participant count is odd, the last employee in the finalized participant list should be marked as **Manual Assignment** and excluded from the automated shuffle. HR will handle that employee's arrangement manually, outside the application. The remaining even number of participants will be shuffled automatically.
+
+Completing the shuffle must not immediately reveal the assignments. Employees should see a locked mystery card until HR explicitly clicks the **Reveal Secret Santa** button. Once revealed, assignments must remain permanent, with no repeated shuffle or reassignment.
+
+After the reveal, employees can view their assigned gift recipient's name, wishlist, product links, reference images, and gifting budget. Every attached product link should include a scannable QR code for convenient access on mobile phones.
+
+Employees can confidentially report over-budget or inappropriate gift requests directly to HR.
+
+Maintaining secrecy is a critical requirement. Employees must never be able to bypass the reveal restrictions, access another employee's assignment, discover who their own Secret Santa is, or retrieve confidential assignment information before HR authorizes the reveal. Only HR should have complete visibility into assignments.
+
+The application should have a clean, minimal, red-and-white Christmas-themed interface with intuitive navigation, clear instructions, and no heavy animations or unnecessary complexity.
+
+The goal is to make Secret Santa at Involead enjoyable, fair, confidential, and effortless, while giving HR complete administrative control.
+
+**Functionality first. Great user experience second. Visual polish last.**
+
+also in env only need adminADMIN_EMAIL=
+ADMIN_PASSWORD=
+
+MONGODB_URI= while deployment 
